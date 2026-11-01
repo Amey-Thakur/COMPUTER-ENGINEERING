@@ -254,6 +254,7 @@ A curated collection of engineering projects developed throughout the program, d
 > **Applied Research Methodology**: Unlike prescribed coursework, these tracks focus on **experimental application**, translating abstract theoretical concepts into functional, domain-specific architectures.
 
 🤖 **Artificial Intelligence & Neural Research**
+- [x] **[AI Engineering](https://github.com/Amey-Thakur/AI-ENGINEERING)** · Fifty-Lesson Course, Perceptron to Transformer Block, Standard Library Only
 - [x] **[ResearchGate Archive](https://github.com/Amey-Thakur/RESEARCHGATE)** · Technical Companion & Scholarly Mirror
 - [x] **[Deepfake Audio Synthesis](https://github.com/Amey-Thakur/DEEPFAKE-AUDIO)** · Neural TTS Zero-Shot Voice Cloning (SV2TTS)
 - [x] **[Sentiment Analyzer](https://github.com/Amey-Thakur/SENTIMENT-ANALYZER)** · Hybrid NLP Core & Sentiment Analysis Engine
